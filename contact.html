@@ -12,9 +12,16 @@
 <meta property="og:title" content="Contact | Stonepress">
 <meta property="og:description" content="Contact Stonepress and STRIPP'D JUICE LLC in Riverton, New Jersey. Wholesale, events, press, and general questions.">
 <meta property="og:url" content="https://stonepressjuice.com/contact.html">
+<link rel="canonical" href="https://stonepressjuice.com/contact.html">
+<meta property="og:image" content="https://stonepressjuice.com/favicon.svg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Contact | Stonepress">
+<meta name="twitter:description" content="Contact Stonepress and STRIPP'D JUICE LLC in Riverton, New Jersey. Wholesale, events, press, and general questions.">
+<meta name="twitter:image" content="https://stonepressjuice.com/favicon.svg">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="site">
   <div class="wrap">
     <a class="wordmark" href="index.html">STONE<span>PRESS</span></a>
@@ -29,13 +36,15 @@
   </div>
 </header>
 
+<main id="main">
+
 <section class="block">
   <div class="wrap">
-    <h2 class="title">Contact</h2>
+    <h1 class="title">Contact</h1>
     <p class="lede">Questions about the menu, a location, wholesale, an event, or press: write to us here.</p>
     <p style="margin-top:14px; max-width:760px">Prefer direct email? Write to <a href="mailto:placeofpeacellc56@gmail.com">placeofpeacellc56@gmail.com</a>. For wholesale and partnership inquiries, the wholesale page explains how the program will work, and the fastest route is the same address with the subject Stonepress wholesale inquiry.</p>
 
-    <form class="contact" method="post" action="#">
+    <form class="contact" id="contact-form" method="post" action="#">
       <label for="name">Your name</label>
       <input id="name" name="name" type="text" autocomplete="name">
       <label for="email">Your email</label>
@@ -54,7 +63,7 @@
     </form>
 
     <div class="note">
-      <p><strong>Please note:</strong> this form activates when the site launches. Company mail can be sent to STRIPP'D JUICE LLC, 600 Main Street, Riverton, New Jersey 08077.</p>
+      <p><strong>Please note:</strong> sending this form opens your email app with your message addressed to us. Press send there and your message is on its way. Nothing is sent or stored by this website itself. You can also write to us directly at <a href="mailto:placeofpeacellc56@gmail.com">placeofpeacellc56@gmail.com</a>. Company mail can be sent to STRIPP'D JUICE LLC, 600 Main Street, Riverton, New Jersey 08077.</p>
     </div>
   </div>
 
@@ -75,6 +84,8 @@
 
 </section>
 
+</main>
+
 <footer class="site">
   <div class="wrap">
     <a class="wordmark" href="index.html">STONE<span>PRESS</span></a>
@@ -85,6 +96,8 @@
       <a href="locations.html">Locations</a>
       <a href="wholesale.html">Wholesale</a>
       <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
     </nav>
     <p>Operated by STRIPP'D JUICE LLC, a New Jersey limited liability company. Riverton home: 600 Main Street, Riverton, New Jersey 08077.</p>
     <p>Preview site. No location is open yet and nothing is for sale yet.</p>
@@ -95,6 +108,18 @@
 <script>
 var t = new URLSearchParams(window.location.search).get('topic');
 if (t === 'wholesale') { document.getElementById('topic').selectedIndex = 1; }
+</script>
+
+<script>
+document.getElementById('contact-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var name = document.getElementById('name').value.trim();
+  var email = document.getElementById('email').value.trim();
+  var topic = document.getElementById('topic').value;
+  var message = document.getElementById('message').value.trim();
+  var body = 'Name: ' + name + '\nEmail: ' + email + '\nTopic: ' + topic + '\n\n' + message;
+  window.location.href = 'mailto:placeofpeacellc56@gmail.com?subject=' + encodeURIComponent('Stonepress contact: ' + topic) + '&body=' + encodeURIComponent(body);
+});
 </script>
 
 <script>
