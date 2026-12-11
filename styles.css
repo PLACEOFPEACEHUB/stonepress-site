@@ -79,7 +79,7 @@ p.lede { font-size: 18px; color: var(--muted); max-width: 720px; }
   background: var(--card); border: 1px solid var(--line); border-radius: 10px;
   padding: 26px 24px;
 }
-.card h3 { font-size: 19px; color: var(--green); margin-bottom: 8px; }
+.card h2, .card h3 { font-size: 19px; color: var(--green); margin-bottom: 8px; }
 .card p { font-size: 15px; color: var(--muted); }
 .card .tag {
   display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 1px;
@@ -94,12 +94,12 @@ p.lede { font-size: 18px; color: var(--muted); max-width: 720px; }
 .band .card p { color: #cfe0d2; }
 
 .menu-group { margin-top: 36px; }
-.menu-group h3 {
+.menu-group h2 {
   font-size: 22px; color: var(--green-deep); border-bottom: 3px solid var(--citrus);
   padding-bottom: 8px; margin-bottom: 6px;
 }
 .menu-item { padding: 16px 0; border-bottom: 1px solid var(--line); }
-.menu-item h4 { font-size: 18px; color: var(--green); }
+.menu-item h3 { font-size: 18px; color: var(--green); }
 .menu-item p { color: var(--muted); font-size: 15px; max-width: 760px; }
 .note {
   background: #fdf3e3; border: 1px solid var(--citrus-soft); border-radius: 8px;
@@ -107,7 +107,7 @@ p.lede { font-size: 18px; color: var(--muted); max-width: 720px; }
 }
 
 .loc { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 30px; margin-top: 22px; }
-.loc h3 { font-size: 22px; color: var(--green-deep); }
+.loc h2 { font-size: 22px; color: var(--green-deep); }
 .loc .status { font-weight: 700; color: var(--citrus-text); text-transform: uppercase; letter-spacing: 1px; font-size: 13px; }
 .loc p { color: var(--muted); margin-top: 8px; max-width: 760px; }
 
