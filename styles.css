@@ -45,6 +45,9 @@ header.site .wrap {
 nav.main a {
   color: #ffffff; text-decoration: none; margin-left: 22px;
   font-size: 15px; font-weight: 600; letter-spacing: 0.5px;
+  /* Pass 20 (2026-12-13): tap targets — inline-block + vertical padding lifts
+     the nav link box to >=24px tall (measured 17-21px at 390px before). */
+  display: inline-block; padding-top: 4px; padding-bottom: 4px;
 }
 nav.main a:hover { color: var(--citrus-soft); }
 
@@ -137,7 +140,7 @@ footer.site a { color: var(--citrus-soft); }
 
 nav.main a.current { color: var(--citrus-soft); border-bottom: 2px solid var(--citrus); padding-bottom: 2px; }
 nav.foot { margin-top: 14px; }
-nav.foot a { margin-right: 18px; text-decoration: none; font-weight: 600; }
+nav.foot a { margin-right: 18px; text-decoration: none; font-weight: 600; display: inline-block; padding-top: 5px; padding-bottom: 5px; }
 nav.foot a:hover { text-decoration: underline; }
 
 a:focus-visible, button:focus-visible, input:focus-visible,
