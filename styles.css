@@ -40,6 +40,9 @@ header.site .wrap {
 .wordmark {
   font-size: 28px; font-weight: 800; letter-spacing: 3px; color: #ffffff;
   text-decoration: none;
+  /* Pass 21 (2026-12-13): wordmark link box measured 22px tall — 2px under
+     the 24px target floor Pass 20 set for nav links. Guarantee the box. */
+  display: inline-flex; align-items: center; min-height: 24px;
 }
 .wordmark span { color: var(--citrus); }
 nav.main a {
