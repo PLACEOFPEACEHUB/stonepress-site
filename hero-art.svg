@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" role="img" aria-label="Illustration of three Stonepress bottles: a green juice, a citrus juice, and a beet blend">
+  <rect x="4" y="4" width="552" height="432" rx="28" fill="#faf6ef"/>
+  <rect x="4" y="4" width="552" height="432" rx="28" fill="none" stroke="#e3ddd0" stroke-width="2"/>
+  <circle cx="452" cy="98" r="56" fill="#e8862e"/>
+  <circle cx="452" cy="98" r="36" fill="#f6c177"/>
+  <g stroke="#e8862e" stroke-width="4" stroke-linecap="round">
+    <line x1="452" y1="66" x2="452" y2="130"/>
+    <line x1="420" y1="98" x2="484" y2="98"/>
+    <line x1="429" y1="75" x2="475" y2="121"/>
+    <line x1="475" y1="75" x2="429" y2="121"/>
+  </g>
+  <g>
+    <path d="M64 118 C 92 112 108 94 112 64 C 82 70 66 88 64 118 Z" fill="#14532d"/>
+    <path d="M68 112 C 82 96 94 82 106 72" fill="none" stroke="#faf6ef" stroke-width="3" stroke-linecap="round"/>
+    <path d="M96 142 C 118 132 128 116 128 92 C 106 100 96 118 96 142 Z" fill="#4e8d5b"/>
+  </g>
+  <path d="M84 210 c 8 11 12 17 12 24 a 12 12 0 1 1 -24 0 c 0 -7 4 -13 12 -24 Z" fill="#e8862e"/>
+  <ellipse cx="156" cy="354" rx="52" ry="7" fill="#0c3520" opacity="0.14"/>
+  <ellipse cx="280" cy="354" rx="60" ry="8" fill="#0c3520" opacity="0.14"/>
+  <ellipse cx="404" cy="354" rx="52" ry="7" fill="#0c3520" opacity="0.14"/>
+  <g>
+    <rect x="143" y="146" width="26" height="22" rx="5" fill="#e8862e"/>
+    <path d="M146 168 h20 v14 c0 8 6 12 12 16 c8 5 14 10 14 22 v118 a14 14 0 0 1 -14 14 h-44 a14 14 0 0 1 -14 -14 v-118 c0 -12 6 -17 14 -22 c6 -4 12 -8 12 -16 Z" fill="#4e8d5b"/>
+    <rect x="131" y="258" width="50" height="64" rx="7" fill="#faf6ef"/>
+    <path d="M156 306 c -12 -4 -18 -14 -19 -28 c 13 2 21 10 23 22 c 6 -8 8 -16 8 -24 c 8 10 6 24 -2 30 c -3 2 -7 2 -10 0 Z" fill="#14532d"/>
+  </g>
+  <g>
+    <rect x="261" y="102" width="38" height="26" rx="6" fill="#0c3520"/>
+    <path d="M265 128 h30 v18 c0 8 6 13 13 18 c9 6 14 12 14 26 v148 a14 14 0 0 1 -14 14 h-56 a14 14 0 0 1 -14 -14 v-148 c0 -14 5 -20 14 -26 c7 -5 13 -10 13 -18 Z" fill="#e8862e"/>
+    <rect x="250" y="234" width="60" height="78" rx="8" fill="#faf6ef"/>
+    <circle cx="280" cy="262" r="15" fill="none" stroke="#e8862e" stroke-width="3"/>
+    <g stroke="#e8862e" stroke-width="2.4" stroke-linecap="round">
+      <line x1="280" y1="249" x2="280" y2="275"/>
+      <line x1="267" y1="262" x2="293" y2="262"/>
+      <line x1="271" y1="253" x2="289" y2="271"/>
+      <line x1="289" y1="253" x2="271" y2="271"/>
+    </g>
+    <rect x="262" y="288" width="36" height="5" rx="2.5" fill="#14532d"/>
+    <rect x="268" y="298" width="24" height="5" rx="2.5" fill="#14532d" opacity="0.55"/>
+  </g>
+  <g>
+    <rect x="391" y="146" width="26" height="22" rx="5" fill="#0c3520"/>
+    <path d="M394 168 h20 v14 c0 8 6 12 12 16 c8 5 14 10 14 22 v118 a14 14 0 0 1 -14 14 h-44 a14 14 0 0 1 -14 -14 v-118 c0 -12 6 -17 14 -22 c6 -4 12 -8 12 -16 Z" fill="#7a2e3a"/>
+    <rect x="379" y="258" width="50" height="64" rx="7" fill="#faf6ef"/>
+    <path d="M404 274 c 10 0 16 8 16 17 c 0 10 -7 19 -16 25 c -9 -6 -16 -15 -16 -25 c 0 -9 6 -17 16 -17 Z" fill="#7a2e3a"/>
+    <path d="M404 316 c 0 6 -1 9 -3 13" fill="none" stroke="#7a2e3a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M404 274 c -2 -8 -7 -13 -14 -15 c 1 8 5 13 11 16 M404 274 c 2 -8 7 -13 14 -15 c -1 8 -5 13 -11 16" fill="none" stroke="#14532d" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <rect x="56" y="352" width="448" height="10" rx="5" fill="#0c3520"/>
+  <g fill="#14532d">
+    <circle cx="84" cy="392" r="4"/>
+    <circle cx="280" cy="392" r="4" fill="#e8862e"/>
+    <circle cx="476" cy="392" r="4"/>
+  </g>
+</svg>

@@ -13,11 +13,15 @@
 <meta property="og:description" content="Contact Stonepress and STRIPP'D JUICE LLC in Riverton, New Jersey. Wholesale, events, press, and general questions.">
 <meta property="og:url" content="https://stonepressjuice.com/contact.html">
 <link rel="canonical" href="https://stonepressjuice.com/contact.html">
-<meta property="og:image" content="https://stonepressjuice.com/favicon.svg">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://stonepressjuice.com/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Stonepress wordmark with an illustration of three bottled juices: green, citrus, and beet">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Contact | Stonepress">
 <meta name="twitter:description" content="Contact Stonepress and STRIPP'D JUICE LLC in Riverton, New Jersey. Wholesale, events, press, and general questions.">
-<meta name="twitter:image" content="https://stonepressjuice.com/favicon.svg">
+<meta name="twitter:image" content="https://stonepressjuice.com/og-image.png">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -46,9 +50,9 @@
 
     <form class="contact" id="contact-form" method="post" action="#">
       <label for="name">Your name</label>
-      <input id="name" name="name" type="text" autocomplete="name">
+      <input id="name" name="name" type="text" autocomplete="name" required>
       <label for="email">Your email</label>
-      <input id="email" name="email" type="email" autocomplete="email">
+      <input id="email" name="email" type="email" autocomplete="email" required>
       <label for="topic">Topic</label>
       <select id="topic" name="topic">
         <option>General question</option>
@@ -58,12 +62,12 @@
         <option>Jobs</option>
       </select>
       <label for="message">Message</label>
-      <textarea id="message" name="message" rows="6"></textarea>
+      <textarea id="message" name="message" rows="6" required></textarea>
       <button type="submit">Send message</button>
     </form>
 
     <div class="note">
-      <p><strong>Please note:</strong> sending this form opens your email app with your message addressed to us. Press send there and your message is on its way. Nothing is sent or stored by this website itself. You can also write to us directly at <a href="mailto:placeofpeacellc56@gmail.com">placeofpeacellc56@gmail.com</a>. Company mail can be sent to STRIPP'D JUICE LLC, 600 Main Street, Riverton, New Jersey 08077.</p>
+      <p><strong>Please note:</strong> this form sends your message straight to our inbox through our form delivery service, and a note under the form confirms when it lands. Nothing is stored by this website itself. If sending fails, your email app opens with your message addressed to us instead. You can also write to us directly at <a href="mailto:placeofpeacellc56@gmail.com">placeofpeacellc56@gmail.com</a>. Company mail can be sent to STRIPP'D JUICE LLC, 600 Main Street, Riverton, New Jersey 08077.</p>
     </div>
   </div>
 
@@ -77,7 +81,7 @@
         <input id="signup-email" name="email" type="email" autocomplete="email" required placeholder="Your email address">
         <button type="submit">Join the launch list</button>
       </form>
-      <p class="fineprint">Joining opens your email app with a short message addressed to us. Press send there and you are on the list. You can also write to us directly at <a href="mailto:placeofpeacellc56@gmail.com">placeofpeacellc56@gmail.com</a>.</p>
+      <p class="fineprint">The form sends your address straight to our inbox, and a note under the form confirms when it lands. If sending fails, your email app opens with the message addressed to us instead. You can also write to us directly at <a href="mailto:placeofpeacellc56@gmail.com">placeofpeacellc56@gmail.com</a>.</p>
     </div>
   </div>
 </div>
@@ -105,32 +109,6 @@
   </div>
 </footer>
 
-<script>
-var t = new URLSearchParams(window.location.search).get('topic');
-if (t === 'wholesale') { document.getElementById('topic').selectedIndex = 1; }
-</script>
-
-<script>
-document.getElementById('contact-form').addEventListener('submit', function (e) {
-  e.preventDefault();
-  var name = document.getElementById('name').value.trim();
-  var email = document.getElementById('email').value.trim();
-  var topic = document.getElementById('topic').value;
-  var message = document.getElementById('message').value.trim();
-  var body = 'Name: ' + name + '\nEmail: ' + email + '\nTopic: ' + topic + '\n\n' + message;
-  window.location.href = 'mailto:placeofpeacellc56@gmail.com?subject=' + encodeURIComponent('Stonepress contact: ' + topic) + '&body=' + encodeURIComponent(body);
-});
-</script>
-
-<script>
-document.querySelectorAll('form.signup').forEach(function (f) {
-  f.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var em = f.querySelector('input[name="email"]').value.trim();
-    var body = 'Please add this email to the Stonepress launch list: ' + em + '\n\nI understand the drink line is in development and nothing is for sale yet.';
-    window.location.href = 'mailto:placeofpeacellc56@gmail.com?subject=' + encodeURIComponent('Stonepress launch list signup') + '&body=' + encodeURIComponent(body);
-  });
-});
-</script>
+<script src="forms.js" defer></script>
 </body>
 </html>
